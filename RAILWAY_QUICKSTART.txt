@@ -1,0 +1,26 @@
+CATERBIDS — EASY RAILWAY UPLOAD
+
+1. Put the app in a GitHub repo OR use the prepared deploy zip contents as your source.
+2. In Railway, create a New Project.
+3. Deploy from GitHub repo.
+4. Railway should use:
+   - Node 20.x
+   - npm start
+5. Set these env vars in Railway:
+   - NODE_ENV=production
+   - BASE_URL=https://your-domain.com
+   - SESSION_SECRET=strong-random-secret
+   - GOOGLE_CLIENT_ID
+   - GOOGLE_CLIENT_SECRET
+   - FACEBOOK_APP_ID
+   - FACEBOOK_APP_SECRET
+   - STRIPE_SECRET_KEY
+   - STRIPE_WEBHOOK_SECRET
+   - SENDGRID_API_KEY
+   - ANTHROPIC_API_KEY (if AI features used)
+6. Add your domain after the app deploys.
+7. Rotate any real secrets from the old local .env before going live.
+
+Important:
+- This project uses SQLite. Fine for MVP testing, but backups matter.
+- Local install failed because the Mac is on Node 25. Railway should be set to Node 20.x.
